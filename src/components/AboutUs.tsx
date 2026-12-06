@@ -30,7 +30,7 @@ export function AboutUs() {
           <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">
             {t.about.heading}
           </h2>
-          
+
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto">
             {t.about.introP1}
           </p>
@@ -38,82 +38,33 @@ export function AboutUs() {
 
         {/* Main Philosophy & Background Card */}
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200/80 mb-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            
-            <div className="lg:col-span-7 space-y-5 text-slate-700 leading-relaxed text-sm sm:text-base">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-100">
-                <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>香港持牌放債人 · 按揭融資專項</span>
-              </div>
-
-              <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
-                {t.about.heading}
-              </h3>
-
-              <p className="text-slate-600 leading-relaxed">
-                {t.about.introP1}
-              </p>
-
-              <p className="text-slate-600 leading-relaxed">
-                {t.about.introP2}
-              </p>
-
-              <div className="pt-2 flex flex-wrap gap-3 text-xs font-medium text-slate-700">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/80">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  物業狀況專業評估
-                </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/80">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  嚴格考量還款能力
-                </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/80">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  條款透明無隱藏收費
-                </span>
-              </div>
+          <div className="space-y-5 text-slate-700 leading-relaxed text-sm sm:text-base">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-100">
+              <ShieldCheck className="w-4 h-4 text-emerald-600" />
+              <span>香港持牌放債人 · 按揭融資專項</span>
             </div>
 
-            {/* Performance & Trust Stats */}
-            <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-              <div className="p-5 rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 text-white shadow-md">
-                {/* <p className="text-3xl font-extrabold text-emerald-400 font-mono tracking-tight mb-1">
-                  {t.about.stats.stat1Number}
-                </p>
-                <p className="text-xs text-slate-300 font-medium">
-                  {t.about.stats.stat1Label}
-                </p> */}
-              </div>
+            <p className="text-slate-600 leading-relaxed">
+              {t.about.introP2}
+            </p>
 
-              <div className="p-5 rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 text-white shadow-md">
-                {/* <p className="text-3xl font-extrabold text-emerald-400 font-mono tracking-tight mb-1">
-                  {t.about.stats.stat2Number}
-                </p>
-                <p className="text-xs text-slate-300 font-medium">
-                  {t.about.stats.stat2Label}
-                </p> */}
-              </div>
-
-              <div className="p-5 rounded-2xl bg-gradient-to-br from-emerald-700 to-teal-800 text-white shadow-md">
-                {/* <p className="text-2xl sm:text-3xl font-extrabold text-white font-mono tracking-tight mb-1">
-                  {t.about.stats.stat3Number}
-                </p>
-                <p className="text-xs text-emerald-100 font-medium">
-                  {t.about.stats.stat3Label}
-                </p> */}
-              </div>
-
-              <div className="p-5 rounded-2xl bg-gradient-to-br from-emerald-700 to-teal-800 text-white shadow-md">
-                {/* <p className="text-3xl font-extrabold text-white font-mono tracking-tight mb-1">
-                  {t.about.stats.stat4Number}
-                </p>
-                <p className="text-xs text-emerald-100 font-medium">
-                  {t.about.stats.stat4Label}
-                </p> */}
-              </div>
+            <div className="pt-2 flex flex-wrap gap-3 text-xs font-medium text-slate-700">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/80">
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                物業狀況專業評估
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/80">
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                嚴格考量還款能力
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/80">
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                條款透明無隱藏收費
+              </span>
             </div>
-
           </div>
+
+          {/* Performance & Trust Stats temporarily hidden */}
         </div>
 
         {/* Two Core Pillars Section */}
