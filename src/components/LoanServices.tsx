@@ -46,7 +46,13 @@ export function LoanServices() {
         </div>
 
         {/* Product Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div
+          className={
+            t.services.items.length === 1
+              ? 'max-w-3xl mx-auto'
+              : 'grid grid-cols-1 md:grid-cols-2 gap-8'
+          }
+        >
           {t.services.items.map((service) => (
             <div 
               key={service.id}
@@ -95,7 +101,7 @@ export function LoanServices() {
                   href="#apply"
                   className="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm text-center transition-colors shadow-xs flex items-center justify-center gap-1.5"
                 >
-                  <span>立即申請</span>
+                  <span>{t.common.navApply}</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
